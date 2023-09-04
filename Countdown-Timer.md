@@ -20,3 +20,11 @@ To run this project locally, follow these steps:
 
 `git clone<repository-url>`
 
+Clone the Git repository to your local machine:
+
+Copy code
+`git clone <>`
+Open the project directory in your preferred code editor.
+
+
+
