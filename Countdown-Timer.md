@@ -42,8 +42,6 @@ Open the project directory in your preferred code editor.
 
 * Once the timer reaches 00:00, it will stop automatically.
 
-* Feel free to contribute to this project or customize it according to your needs. Contributions are welcome through Git.
-
 **Contributors**
 
 This project was developed by a team of four dedicated individuals, each contributing to different aspects of the project:
