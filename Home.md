@@ -1,1 +1,1 @@
-Welcome to the Contddown_Timer wiki!
+Welcome to the Countdown_Timer wiki!
