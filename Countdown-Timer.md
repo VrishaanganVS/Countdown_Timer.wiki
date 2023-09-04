@@ -46,13 +46,13 @@ Open the project directory in your preferred code editor.
 
 This project was developed by a team of four dedicated individuals, each contributing to different aspects of the project:
 
-Vrishaangan VS: Responsible for the HTML structure and CSS styles.
+**Vrishaangan VS** : Responsible for the HTML structure and CSS styles.
 
-Madhav Madan: Implemented the JavaScript logic for the countdown timer.
+**Madhav Madan** : Implemented the JavaScript logic for the countdown timer.
 
-Om Vats: Added input validation for minutes.
+**Om Vats** : Added input validation for minutes.
 
-Arjun Sharma: Implemented the Start button functionality and countdown display.
+**Arjun Sharma **: Implemented the Start button functionality and countdown display.
 
 
 
