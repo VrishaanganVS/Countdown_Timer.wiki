@@ -2,13 +2,13 @@
 
 **Table of Contents**
 
-Project Description
+* Project Description
 
-Installation
+* Installation
 
-Usage
+* Usage
 
-Contributors
+* Contributors
 
 **Project Description**
 
