@@ -1,5 +1,5 @@
 **Countdown Timer Project**
-
+***
 **Table of Contents**
 
 * Project Description
