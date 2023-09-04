@@ -28,5 +28,34 @@ Clone the Git repository to your local machine:
 
 Open the project directory in your preferred code editor.
 
+**Usage**
+
+* To use the Countdown Timer web application, follow these instructions:
+
+* Open the index.html file in a web browser.
+
+* Enter the desired countdown time in minutes into the input field labeled "Set timer (minutes)."
+
+* Click the "Start" button to initiate the countdown timer.
+
+* The timer will display the remaining time in the format "MM:SS."
+
+* Once the timer reaches 00:00, it will stop automatically.
+
+* Feel free to contribute to this project or customize it according to your needs. Contributions are welcome through Git.
+
+**Contributors**
+
+This project was developed by a team of four dedicated individuals, each contributing to different aspects of the project:
+
+User 1: Responsible for the HTML structure and CSS styles.
+
+User 2: Implemented the JavaScript logic for the countdown timer.
+
+User 3: Added input validation for minutes.
+
+User 4: Implemented the Start button functionality and countdown display.
+
+
 
 
