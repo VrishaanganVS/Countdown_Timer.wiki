@@ -1,1 +1,0 @@
-The Countdown Timer Project is a web application that allows users to set a countdown timer for a specified number of minutes. This simple yet useful tool can be handy in various situations, such as timing tasks, workouts, or breaks. The project is built using HTML, CSS, and JavaScript, following agile development principles and collaboration through Git.
