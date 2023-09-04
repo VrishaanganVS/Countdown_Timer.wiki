@@ -23,7 +23,7 @@ To run this project locally, follow these steps:
 Clone the Git repository to your local machine:
 
 Copy code
-`git clone <https://github.com/VrishaanganVS/Countdown_Timer.wiki.git>`
+`git clone <https://github.com/VrishaanganVS/Countdown_Timer>`
 Open the project directory in your preferred code editor.
 
 
