@@ -52,7 +52,7 @@ This project was developed by a team of four dedicated individuals, each contrib
 
 **Om Vats** : Added input validation for minutes.
 
-**Arjun Sharma **: Implemented the Start button functionality and countdown display.
+**Arjun Sharma ** : Implemented the Start button functionality and countdown display.
 
 
 
